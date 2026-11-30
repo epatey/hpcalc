@@ -1,0 +1,15 @@
+oemfont.zip holds one font file, opt/wine/share/wine/fonts/cp437cour.ttf.
+
+Original work: "Px437 IBM VGA 8x14" from The Ultimate Oldschool PC Font Pack v2.2,
+(c) 2016-2020 VileR, https://int10h.org/oldschool-pc-fonts/
+
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0),
+https://creativecommons.org/licenses/by-sa/4.0/
+The full license text is in LICENSE.TXT in this folder, copied from the font pack.
+
+Changes made to the original:
+- The font is renamed to "Courier New".
+- The character map maps each CP1252 code point to the CP437 glyph at the same byte.
+- The character cell is trimmed from 14 rows to 12 rows.
+
+The modified font is licensed under CC BY-SA 4.0.
